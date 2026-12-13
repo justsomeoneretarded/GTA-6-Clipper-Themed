@@ -1,49 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T01:56:36Z",
+  "generated_at": "2026-12-13T06:30:49Z",
   "scanned": {
-    "fbba01eb2491ccbfd24e": "2026-12-02T14:32:05Z",
-    "b8e833daf2cc712abe91": "2026-12-02T14:32:05Z",
-    "4d7ae03286d38472c4c4": "2026-12-02T14:32:05Z",
-    "004eac50568201d799c0": "2026-12-02T14:32:27Z",
-    "6cb265502e366607f59a": "2026-12-02T14:32:27Z",
-    "2c39ca0be4fd0ffb4171": "2026-12-02T14:32:27Z",
-    "7ed5c07abd0fef326bb0": "2026-12-02T14:33:16Z",
-    "bfea25c564b68e0b5835": "2026-12-02T14:33:33Z",
-    "a26635319abafe2ef30e": "2026-12-02T14:33:33Z",
-    "6e2196483d11654d429c": "2026-12-02T14:33:33Z",
-    "54d695b0fb6de9f63541": "2026-12-02T14:33:57Z",
-    "bd46a0d90c99cbe2a56d": "2026-12-02T14:33:57Z",
-    "7996aced651c1673b1ca": "2026-12-02T14:33:57Z",
-    "5202ddd59c42ddafc47d": "2026-12-02T14:34:37Z",
-    "a092800615d30a3cb9fc": "2026-12-02T14:34:53Z",
-    "e669c4f2ff5e4be9fc4f": "2026-12-02T14:34:53Z",
-    "bdf88d482c9c3d0befaa": "2026-12-02T14:34:53Z",
-    "2942662fabf315b72d8b": "2026-12-02T14:35:24Z",
-    "6f6f29bf7f46a2ccbb9d": "2026-12-02T14:35:24Z",
-    "c3d4eb4db49f4a405fcb": "2026-12-02T14:35:24Z",
-    "02b4127d459899dea6e9": "2026-12-02T14:36:07Z",
-    "d7438bdca01b002147f3": "2026-12-02T14:36:29Z",
-    "fb96b039176400191729": "2026-12-02T14:36:29Z",
-    "aeab676808ee5dbbe740": "2026-12-02T14:36:29Z",
-    "99105408de083b007410": "2026-12-02T14:36:45Z",
-    "db6cd849ea5b8fa32ba1": "2026-12-02T14:36:45Z",
-    "185d36c27319a21e299c": "2026-12-02T14:36:45Z",
-    "2614aea3fbf03ac62714": "2026-12-02T14:37:27Z",
-    "b5cfea8d638714da1f44": "2026-12-02T14:37:45Z",
-    "fa1cef0818fe580f45fb": "2026-12-02T14:37:45Z",
-    "fd110b5758df9ee31dc5": "2026-12-02T14:37:45Z",
-    "ea0f9c967ec8d0e006d9": "2026-12-02T14:38:09Z",
-    "2507e0e46e5d775fdfd0": "2026-12-02T14:38:09Z",
-    "fdad4d4064ce290d7199": "2026-12-02T14:38:09Z",
-    "61c2cd6de5f766a42e92": "2026-12-02T14:38:38Z",
-    "29e93b1d51211f5c5468": "2026-12-02T14:39:08Z",
-    "eeee097bdc2e89088a1b": "2026-12-02T14:39:08Z",
-    "a31f8c2adfe279a4e6cd": "2026-12-02T14:39:08Z",
-    "4e6dd08782502f3d5523": "2026-12-02T14:39:16Z",
-    "4a286e3a0a30711b1d20": "2026-12-02T14:39:43Z",
-    "b3bc6a13ac0057a20e52": "2026-12-02T14:40:06Z",
-    "a2b85ac351fc0d7fa768": "2026-12-02T14:40:28Z",
     "3e432b9c9fd6961421be": "2026-12-03T18:56:58Z",
     "0f14d27150be7d4472ad": "2026-12-03T18:56:58Z",
     "4341c1b0206b285d8531": "2026-12-03T18:56:58Z",
@@ -541,6 +499,54 @@
     "a5c6db6a6c68068fc65c": "2026-12-11T22:21:52Z",
     "8aa481da689c5c203eb0": "2026-12-11T22:21:52Z",
     "14023d2b02ed6ae00dcc": "2026-12-11T22:22:23Z",
+    "daee31366de8a8cf7da6": "2026-12-12T20:54:46Z",
+    "1beaf2e52fd2e0ff9cb2": "2026-12-12T20:54:46Z",
+    "c491a680fd94ed3d3815": "2026-12-12T20:54:46Z",
+    "d96f3ccff4cae3af2e0e": "2026-12-12T20:55:15Z",
+    "5a75af6d8b03bdfdd206": "2026-12-12T20:55:15Z",
+    "aa8ba91f12581a92c065": "2026-12-12T20:55:15Z",
+    "85bc5a7f300f116b95dc": "2026-12-12T20:56:12Z",
+    "6297eb90a2ffb1663a6b": "2026-12-12T20:56:35Z",
+    "c9078ea0233e117205fb": "2026-12-12T20:56:35Z",
+    "7146d99f7c9b115ad327": "2026-12-12T20:56:35Z",
+    "69917c64c6929dea8210": "2026-12-12T20:57:00Z",
+    "bbe3579001b8c9e4111b": "2026-12-12T20:57:00Z",
+    "45789c418eac0d3deacf": "2026-12-12T20:57:00Z",
+    "3755b1756be04df52d53": "2026-12-12T20:57:36Z",
+    "6a73058896c51fddaa17": "2026-12-12T20:58:00Z",
+    "6963677676a8012821d4": "2026-12-12T20:58:00Z",
+    "d1edcf2d66f703aeb0ee": "2026-12-12T20:58:00Z",
+    "d22957204f19f8378dd2": "2026-12-12T20:58:30Z",
+    "267c40683499d9342f2b": "2026-12-12T20:58:30Z",
+    "51d86a33a933e7cc1f44": "2026-12-12T20:58:30Z",
+    "a01560d058547518e572": "2026-12-12T20:59:04Z",
+    "aec7076fbb1e69881044": "2026-12-12T20:59:41Z",
+    "b5a8f6576683b2e75554": "2026-12-12T20:59:41Z",
+    "04aca50527a312122e6c": "2026-12-12T20:59:41Z",
+    "5f37ca3006dcf1f5c5eb": "2026-12-12T21:00:14Z",
+    "aad20d2272d6d5dde3e0": "2026-12-12T21:00:14Z",
+    "e64fcef0d09df9eafb74": "2026-12-12T21:00:14Z",
+    "904dadc728a178ff7618": "2026-12-12T21:00:47Z",
+    "827e9792c284a9585235": "2026-12-12T21:01:12Z",
+    "1381e8d630d14133f59a": "2026-12-12T21:01:12Z",
+    "3025ca6fe748ac49130c": "2026-12-12T21:01:12Z",
+    "b87d71e0dcf20b945996": "2026-12-12T21:01:35Z",
+    "7748d5453f18617db265": "2026-12-12T21:01:35Z",
+    "66796471a6baa198d372": "2026-12-12T21:01:35Z",
+    "19ca8a8e7acd578f12f7": "2026-12-12T21:02:08Z",
+    "80f8717d197ae798579f": "2026-12-12T21:02:37Z",
+    "f7b61fd68c8078c80648": "2026-12-12T21:02:37Z",
+    "df29eaf4312038d7079c": "2026-12-12T21:02:37Z",
+    "e09fdf0f6d333fb5f347": "2026-12-12T21:03:10Z",
+    "f0bffbabe29c38320da3": "2026-12-12T21:03:10Z",
+    "5e291296d6a52a91b1f4": "2026-12-12T21:03:10Z",
+    "1c1c24bd7c1ff0df5503": "2026-12-12T21:03:39Z",
+    "e6d0c16df60a3edd89bc": "2026-12-12T21:04:11Z",
+    "68c448d2f7de41b22ba8": "2026-12-12T21:04:11Z",
+    "e5cf689c97720b689bd7": "2026-12-12T21:04:11Z",
+    "e28f63c448d11fa892b7": "2026-12-12T21:04:49Z",
+    "775f9f081b583b03be75": "2026-12-12T21:04:49Z",
+    "e44de38eff08c9733ff0": "2026-12-12T21:04:49Z",
     "fc77344b054c408c92d1": "2026-12-03T13:20:04Z",
     "e3ec341ba86e9949d00c": "2026-12-03T13:21:48Z",
     "bb72126440aecc06d088": "2026-12-03T13:24:02Z",
@@ -761,7 +767,6 @@
     "d03ced760a0c76e0dcd1": "2026-12-11T08:22:08Z",
     "a4cf140aed592c217991": "2026-12-12T01:26:00Z",
     "5e6fdf7b9108ed2d265f": "2026-12-12T01:26:00Z",
-    "daee31366de8a8cf7da6": "2026-12-12T01:26:00Z",
     "119b6cd195096c85de74": "2026-12-12T01:28:03Z",
     "1fb46ffcc46709d4e22a": "2026-12-12T01:29:28Z",
     "b4e3701f8279ff3a045f": "2026-12-12T01:31:21Z",
@@ -778,25 +783,29 @@
     "4d3b5aa736900729aa57": "2026-12-12T01:45:16Z",
     "690fd1f27954217cc9a1": "2026-12-12T01:47:19Z",
     "366aec6ab4fc83103c20": "2026-12-12T01:49:23Z",
-    "4f7c8e168224f2fc2050": "2026-12-12T01:51:24Z"
+    "4f7c8e168224f2fc2050": "2026-12-12T01:51:24Z",
+    "d57417a932942d16738a": "2026-12-13T06:08:16Z",
+    "63afd689168bac761154": "2026-12-13T06:08:16Z",
+    "2ffe9b42e286e9a86669": "2026-12-13T06:08:16Z",
+    "620923d0fa886972b3fe": "2026-12-13T06:09:22Z",
+    "e897cc45563ee6b1fb02": "2026-12-13T06:10:23Z",
+    "1d54b00d2227edcb0d80": "2026-12-13T06:12:31Z",
+    "00df758220ab87bfffbe": "2026-12-13T06:13:00Z",
+    "918a909537d6fc838d26": "2026-12-13T06:13:00Z",
+    "315a0ad468fbf0bc7e8b": "2026-12-13T06:13:00Z",
+    "a8471628e2a6b6ceb82b": "2026-12-13T06:14:11Z",
+    "7ac7791e698b93d63784": "2026-12-13T06:15:12Z",
+    "65b7e0116c7a0f0a662c": "2026-12-13T06:17:16Z",
+    "5d7843c4c028dd2dcd85": "2026-12-13T06:18:26Z",
+    "dcc4e0cdcd636e92ae5b": "2026-12-13T06:19:35Z",
+    "74841405bf4045000895": "2026-12-13T06:20:36Z",
+    "cbf23571eea44ae1dc4d": "2026-12-13T06:21:40Z",
+    "c0429f84aad212a00859": "2026-12-13T06:22:34Z",
+    "3b67a03dcbd500471d84": "2026-12-13T06:23:30Z",
+    "e7e3c99dce88ed3e33b5": "2026-12-13T06:24:37Z",
+    "4e5d93df700cf7132fad": "2026-12-13T06:25:44Z"
   },
   "sources": {
-    "twitch-clip:AntsyPolishedKoupreyBibleThump-NHTlUqUqyb4BUNY3": {
-      "key": "twitch-clip:AntsyPolishedKoupreyBibleThump-NHTlUqUqyb4BUNY3",
-      "url": "https://clips.twitch.tv/AntsyPolishedKoupreyBibleThump-NHTlUqUqyb4BUNY3",
-      "platform": "twitch-clip",
-      "title": "MANDY WALKED IN AND I FORGOT ABOUT THE MISSION 😳",
-      "creator": "Tminnzy",
-      "duration": 39.0,
-      "views": 495899,
-      "published": "2026-11-21T19:05:42Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "twitch-vod:2935827889",
-      "parent_offset": 10520.0,
-      "recording": false,
-      "recorded": "2026-11-21T08:12:25Z"
-    },
     "twitch-clip:ConfidentSaltyTireDxAbomb-iIk3rDuqpzOYa8ji": {
       "key": "twitch-clip:ConfidentSaltyTireDxAbomb-iIk3rDuqpzOYa8ji",
       "url": "https://clips.twitch.tv/ConfidentSaltyTireDxAbomb-iIk3rDuqpzOYa8ji",
@@ -972,74 +981,6 @@
       "parent_offset": 51500.0,
       "recording": false,
       "recorded": "2026-11-26T15:39:55Z"
-    },
-    "twitch-vod:2935787599": {
-      "key": "twitch-vod:2935787599",
-      "url": "https://www.twitch.tv/videos/2935787599",
-      "platform": "twitch-vod",
-      "title": "Gta 6",
-      "creator": "moistcr1tikal",
-      "duration": 12296.0,
-      "views": 92875,
-      "published": "2026-11-21T04:21:26Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2935805716": {
-      "key": "twitch-vod:2935805716",
-      "url": "https://www.twitch.tv/videos/2935805716",
-      "platform": "twitch-vod",
-      "title": "[SUBATHON MIAMI] On découvre Vice City sur GTA VI | !subathon !holy !free !submiami",
-      "creator": "JLTomy",
-      "duration": 53090.0,
-      "views": 437283,
-      "published": "2026-11-21T04:45:34Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2935827889": {
-      "key": "twitch-vod:2935827889",
-      "url": "https://www.twitch.tv/videos/2935827889",
-      "platform": "twitch-vod",
-      "title": "#AD | GTA 6 IS FINALLY HERE 🥹 FIRST TIME PLAYING — $10K RUMBLE HEIST!",
-      "creator": "Tminnzy",
-      "duration": 49309.0,
-      "views": 373143,
-      "published": "2026-11-21T05:17:05Z",
-      "rights": "unspecified",
-      "anchors": [
-        10543.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2936722475": {
-      "key": "twitch-vod:2936722475",
-      "url": "https://www.twitch.tv/videos/2936722475",
-      "platform": "twitch-vod",
-      "title": "GTA VI MARATHON🌴 (DAG 4) LIVE 24/7 - !reklame !udfordring !konkurrence (+18)",
-      "creator": "SondergaardLol",
-      "duration": 61757.0,
-      "views": 195188,
-      "published": "2026-11-21T23:44:45Z",
-      "rights": "unspecified",
-      "anchors": [
-        49588.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
     },
     "twitch-vod:2937333836": {
       "key": "twitch-vod:2937333836",
@@ -2577,6 +2518,25 @@
       "recording": false,
       "recorded": ""
     },
+    "twitch-vod:2952391742": {
+      "key": "twitch-vod:2952391742",
+      "url": "https://www.twitch.tv/videos/2952391742",
+      "platform": "twitch-vod",
+      "title": "HI :3 ❄️⛄ HANGING OUT + VARIETY GAMING ❄️⛄ GTA VI 55% ❄️⛄ LOW ENERGY CHILLLING YEA YEAH YEA ❄️⛄ @EMIRU247",
+      "creator": "Emiru",
+      "duration": 19500.0,
+      "views": 514491,
+      "published": "2026-12-07T23:09:06Z",
+      "rights": "unspecified",
+      "anchors": [
+        18467.0,
+        18340.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
     "twitch-vod:2952445584": {
       "key": "twitch-vod:2952445584",
       "url": "https://www.twitch.tv/videos/2952445584",
@@ -2953,6 +2913,85 @@
       "recording": false,
       "recorded": ""
     },
+    "twitch-vod:2956142352": {
+      "key": "twitch-vod:2956142352",
+      "url": "https://www.twitch.tv/videos/2956142352",
+      "platform": "twitch-vod",
+      "title": "🌴 GTA 6: VICIO POTENTE 🌴 + 💥 SORTEO DE LAPTOP GAMING 💥 + 💖 ASMR NOCHE DE PAZ 💖 !SORTEO !ESTRELLAS !CLIPVIRAL",
+      "creator": "Staryuuki",
+      "duration": 21767.0,
+      "views": 78512,
+      "published": "2026-12-12T00:36:16Z",
+      "rights": "unspecified",
+      "anchors": [
+        11049.0,
+        14759.0,
+        13707.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2956248537": {
+      "key": "twitch-vod:2956248537",
+      "url": "https://www.twitch.tv/videos/2956248537",
+      "platform": "twitch-vod",
+      "title": "CATCHING UP ON GAME AWARDS | DAY 7 CH #3 GTA VI [PS5 Pro] | SICK TODAY",
+      "creator": "AdrianaChechik_",
+      "duration": 13140.0,
+      "views": 60773,
+      "published": "2026-12-12T02:39:12Z",
+      "rights": "unspecified",
+      "anchors": [
+        12558.0,
+        12888.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2956347495": {
+      "key": "twitch-vod:2956347495",
+      "url": "https://www.twitch.tv/videos/2956347495",
+      "platform": "twitch-vod",
+      "title": "ルシアマッチョ化計画",
+      "creator": "stylishnoob4",
+      "duration": 38184.0,
+      "views": 381792,
+      "published": "2026-12-12T04:56:51Z",
+      "rights": "unspecified",
+      "anchors": [
+        14954.0,
+        25160.0,
+        24405.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2956680886": {
+      "key": "twitch-vod:2956680886",
+      "url": "https://www.twitch.tv/videos/2956680886",
+      "platform": "twitch-vod",
+      "title": "GTA VI [Part 8] - unmuted vod on the !vods channel",
+      "creator": "vei",
+      "duration": 11312.0,
+      "views": 41719,
+      "published": "2026-12-12T15:25:13Z",
+      "rights": "unspecified",
+      "anchors": [
+        9690.0,
+        11194.0,
+        10924.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
     "youtube:MqFGfn22BmY": {
       "key": "youtube:MqFGfn22BmY",
       "url": "https://www.youtube.com/watch?v=MqFGfn22BmY",
@@ -2962,22 +3001,6 @@
       "duration": 2076.0,
       "views": 893992,
       "published": "2026-11-22T23:36:26Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "youtube:QV9A1GYQ4Sc": {
-      "key": "youtube:QV9A1GYQ4Sc",
-      "url": "https://www.youtube.com/watch?v=QV9A1GYQ4Sc",
-      "platform": "youtube",
-      "title": "GTA 6: 99 Incredible Little Details",
-      "creator": "IGN",
-      "duration": 1183.0,
-      "views": 546494,
-      "published": "2026-11-21T14:00:04Z",
       "rights": "unspecified",
       "anchors": [],
       "parent": "",
@@ -3001,54 +3024,6 @@
       "recording": false,
       "recorded": ""
     },
-    "youtube:Ra6sNe8s2Hc": {
-      "key": "youtube:Ra6sNe8s2Hc",
-      "url": "https://www.youtube.com/watch?v=Ra6sNe8s2Hc",
-      "platform": "youtube",
-      "title": "If You Steal a Car in GTA 6, I’ll Pay For It!",
-      "creator": "MrBeast Gaming",
-      "duration": 1273.0,
-      "views": 16038241,
-      "published": "2026-11-21T20:45:16Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "youtube:S3NEzaumEnQ": {
-      "key": "youtube:S3NEzaumEnQ",
-      "url": "https://www.youtube.com/watch?v=S3NEzaumEnQ",
-      "platform": "youtube",
-      "title": "🗺️EXPLORING GTA 6🗺️",
-      "creator": "Kai Cenat Live",
-      "duration": 24260.0,
-      "views": 1396373,
-      "published": "2026-11-21T23:03:26Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "youtube:SctVkyVR2IA": {
-      "key": "youtube:SctVkyVR2IA",
-      "url": "https://www.youtube.com/watch?v=SctVkyVR2IA",
-      "platform": "youtube",
-      "title": "Modders Aren't Waiting for GTA 6's Missing .EXE",
-      "creator": "Undocumented Behavior",
-      "duration": 632.0,
-      "views": 449714,
-      "published": "2026-11-21T12:35:49Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
     "youtube:VFXleoAq6VA": {
       "key": "youtube:VFXleoAq6VA",
       "url": "https://www.youtube.com/watch?v=VFXleoAq6VA",
@@ -3058,38 +3033,6 @@
       "duration": 4869.0,
       "views": 548933,
       "published": "2026-11-22T15:00:15Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "youtube:c88810jEKMw": {
-      "key": "youtube:c88810jEKMw",
-      "url": "https://www.youtube.com/watch?v=c88810jEKMw",
-      "platform": "youtube",
-      "title": "GTA 6 - CHAPTER 3 CONTINUES! Playing GTA 6 for the First Time",
-      "creator": "TGG",
-      "duration": 41620.0,
-      "views": 522167,
-      "published": "2026-11-21T03:55:26Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "youtube:dMfN68hBoc8": {
-      "key": "youtube:dMfN68hBoc8",
-      "url": "https://www.youtube.com/watch?v=dMfN68hBoc8",
-      "platform": "youtube",
-      "title": "TOP 250 WTF & Funny Moments In GTA 6",
-      "creator": "Red Arcade",
-      "duration": 3014.0,
-      "views": 1723138,
-      "published": "2026-11-21T15:33:25Z",
       "rights": "unspecified",
       "anchors": [],
       "parent": "",
@@ -3454,6 +3397,23 @@
       "alternate_cuts": []
     },
     {
+      "id": "58caec6c2d849367ead4",
+      "span": {
+        "source": "twitch-vod:2952391742",
+        "start": 18322.0,
+        "end": 18356.0
+      },
+      "theme": "comedy",
+      "hook": "Jason rubs lotion on a sunbathing model while the streamer reacts with amusement.",
+      "setup": "Jason continues his awkward massage and receives commentary from the director and chat.",
+      "payoff": "Lucia interrupts angrily, shouting 'Jason, you motherfuckin' Duval, I know you hear me!' as the streamer bursts out laughing.",
+      "evidence": "Lucia confronts Jason angrily during a photo shoot scene.",
+      "score": 88.0,
+      "fingerprint": "89cac898c8c0c8c9.f9edadb8b1515c5e.e9eda9b093515c7e",
+      "gta_vi_evidence": "In-game cinematic featuring Jason and Lucia in Grand Theft Auto VI.",
+      "alternate_cuts": []
+    },
+    {
       "id": "476080268e8671b29aed",
       "span": {
         "source": "twitch-vod:2949305133",
@@ -3689,6 +3649,23 @@
       "score": 87.5,
       "fingerprint": "c3c1c4d6f6642626.2020303031b573e3.0020203031b5fee2",
       "gta_vi_evidence": "Characters Jason and Lucia interact in a motel room during leaked Grand Theft Auto VI gameplay.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "71ae35151df774ff248e",
+      "span": {
+        "source": "twitch-vod:2956680886",
+        "start": 9657.0,
+        "end": 9678.0
+      },
+      "theme": "comedy",
+      "hook": "The player stops a beat-up sports car next to a high-pressure water geyser shooting from the pavement.",
+      "setup": "The player exits the vehicle with a female character and approaches the water spout while discussing what happens if they try to plug it.",
+      "payoff": "The character places a traffic cone over the geyser, causing it to violently blast her backwards onto the sidewalk.",
+      "evidence": "The player drives up to the geyser at 23 seconds, gets out at 26 seconds, places a cone on it at 33 seconds, and gets knocked down by the water pressure.",
+      "score": 87.25,
+      "fingerprint": "5fd6de7ed535e9e1.91d372c4c5c1c1c1.92e67626c5c5e1f9",
+      "gta_vi_evidence": "Vice City HUD and prompt 'OPEN FOR JASON' confirm Grand Theft Auto VI gameplay.",
       "alternate_cuts": []
     },
     {
@@ -4166,23 +4143,6 @@
       "alternate_cuts": []
     },
     {
-      "id": "8ef53fba98f05d46570f",
-      "span": {
-        "source": "youtube:c88810jEKMw",
-        "start": 15052.0,
-        "end": 15080.5
-      },
-      "theme": "mission",
-      "hook": "Kyle calls Lucia while she is parked in a golden vehicle on the roadside.",
-      "setup": "Kyle discusses needing more chemicals and evaluating new suppliers.",
-      "payoff": "Kyle instructs Lucia to talk to the guard at the gate about Kyle's batch.",
-      "evidence": "Lucia receives a phone call from Kyle on screen while parked in a two-tone SUV.",
-      "score": 85.17,
-      "fingerprint": "0909084661466c0a.c2c2d23f21262c19.09094c4e21466c0a",
-      "gta_vi_evidence": "The interface shows an active phone call with Kyle discussing product quality and gate access.",
-      "alternate_cuts": []
-    },
-    {
       "id": "4eccdfa73bdbb2339f6d",
       "span": {
         "source": "twitch-vod:2938510132",
@@ -4197,23 +4157,6 @@
       "score": 85.0,
       "fingerprint": "b8183a383b31e362.a7a9e3e321b3f1e1.a781e3e3a3b3f1c1",
       "gta_vi_evidence": "Onscreen prompts display Jason and Lucia as character names.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "b9ed4ac0b018c8ed8b14",
-      "span": {
-        "source": "twitch-clip:AntsyPolishedKoupreyBibleThump-NHTlUqUqyb4BUNY3",
-        "start": 0.0,
-        "end": 38.8
-      },
-      "theme": "comedy",
-      "hook": "Mandy talking about learning everything about a person from Snapmatic.",
-      "setup": "Jason fixing under the sink while Mandy stands nearby talking about social media and stalking.",
-      "payoff": "Mandy admits she keeps breaking appliances just to get Jason to come see her.",
-      "evidence": "Mandy says: I just want to know why I have to keep breaking appliances to get you to come see me.",
-      "score": 85.0,
-      "fingerprint": "098d8d0d495351ce.86f667e5f5b7e6eb.903839b9d4b6f6ec",
-      "gta_vi_evidence": "Characters Mandy and Jason discussing Snapmatic in a detailed domestic scene.",
       "alternate_cuts": []
     },
     {
@@ -4367,6 +4310,23 @@
       "score": 84.08,
       "fingerprint": "8704c8dcde1fde5c.130f9797b6333232.602807d6931373d0",
       "gta_vi_evidence": "Jason and Lucia walk on Washington Beach discussing the pool and beach crowds.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "90258a50c1dec221109e",
+      "span": {
+        "source": "twitch-vod:2956142352",
+        "start": 10236.74,
+        "end": 10259.74
+      },
+      "theme": "mission",
+      "hook": "Lucia climbs a wall to sneak into a restricted alleyway.",
+      "setup": "Lucia equips a mask and sneaks behind a red dumpster, waiting in cover.",
+      "payoff": "Two pedestrians walk into the alley and Lucia ambushes and eliminates them with gunfire.",
+      "evidence": "Lucia climbs the wall at 22 seconds, hides behind the dumpster, and opens fire on the two men at 40 seconds.",
+      "score": 84.0,
+      "fingerprint": "cb6c5ddc7c3d3d3b.cb0b03cbcdcd8fb6.f6f5d5c7c7472707",
+      "gta_vi_evidence": "The VI logo and Spanish weapon inventory wheel confirm Grand Theft Auto VI gameplay.",
       "alternate_cuts": []
     },
     {
@@ -5014,20 +4974,20 @@
       "alternate_cuts": []
     },
     {
-      "id": "eae2224c13a6dda84fde",
+      "id": "9e90c383094191a15fde",
       "span": {
-        "source": "youtube:S3NEzaumEnQ",
-        "start": 10536.34,
-        "end": 10555.84
+        "source": "twitch-vod:2952391742",
+        "start": 18365.0,
+        "end": 18397.5
       },
       "theme": "mission",
-      "hook": "Lucia opens her smartphone to request a ride using the RydeMe app.",
-      "setup": "Lucia stands on the sidewalk and selects a destination on her phone.",
-      "payoff": "The requested white SUV arrives, and Lucia enters as a passenger.",
-      "evidence": "Lucia uses the RydeMe app on her phone and enters the vehicle when it arrives.",
-      "score": 82.83,
-      "fingerprint": "8d417a700c0266f4.cada586320e2b9e6.092969602010b0f0",
-      "gta_vi_evidence": "The smartphone interface displaying 'RydeMe' and the Jason & Lucia map tabs confirm GTA VI gameplay.",
+      "hook": "Jason confronts Rodney at a poolside film shoot.",
+      "setup": "Jason steps up to Rodney shouting 'That's my wife!' and a brawl begins in front of the crew.",
+      "payoff": "Jason punches Rodney and knocks him down on the poolside grass.",
+      "evidence": "Jason and Rodney exchange punches during a film shoot by a pool while crew members watch.",
+      "score": 82.75,
+      "fingerprint": "d1f9d2d6df5b4dcb.61e9e6cf9fbbb5ee.c9edf7b7ae6bed8c",
+      "gta_vi_evidence": "Grand Theft Auto VI characters Jason and Rodney fighting by a pool with on-screen subtitle prompts.",
       "alternate_cuts": []
     },
     {
@@ -5062,23 +5022,6 @@
       "score": 82.67,
       "fingerprint": "9680e66dccec6571.9680e66dccec6571.9680e86ccccd6d71",
       "gta_vi_evidence": "Pause menu map displaying Jason and Lucia tabs, build version, and Gibson Brothers Bank robbery target details.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "260e6198e3937dd7a257",
-      "span": {
-        "source": "twitch-vod:2935787599",
-        "start": 10081.08,
-        "end": 10093.58
-      },
-      "theme": "mission",
-      "hook": "The appraiser reveals a watch and statue, leaving the players with a choice.",
-      "setup": "The characters decide whether to give the artifact to the appraiser.",
-      "payoff": "The appraiser hands over money and warns them not to mess with him.",
-      "evidence": "Appraiser says 'Stay in touch, we'll text you for updates' and 'Don't fuck with us.'",
-      "score": 82.5,
-      "fingerprint": "69439313b3a3233a.8112161696d21000.1c1c8ca8a8e86c6c",
-      "gta_vi_evidence": "",
       "alternate_cuts": []
     },
     {
@@ -5591,6 +5534,23 @@
       "alternate_cuts": []
     },
     {
+      "id": "e06324240f1dbbc11730",
+      "span": {
+        "source": "twitch-vod:2956680886",
+        "start": 9573.0,
+        "end": 9596.0
+      },
+      "theme": "driving",
+      "hook": "The green car drifts down the highway under elevated metro tracks.",
+      "setup": "The player navigates city streets and highway off-ramps in Vice City.",
+      "payoff": "Another vehicle collides and flips into the air at the intersection.",
+      "evidence": "A green sports car drives through city streets, exits the highway, and encounters a sudden collision where a vehicle flips in the air at 29 seconds.",
+      "score": 78.5,
+      "fingerprint": "03078687111459c9.278c8d1f0d1571e1.131b1f878d95f1e1",
+      "gta_vi_evidence": "The map interface shown earlier confirms the location as Vice City, and the HUD elements match GTA VI.",
+      "alternate_cuts": []
+    },
+    {
       "id": "a9aeed8dd9b1311dbaa2",
       "span": {
         "source": "twitch-vod:2952171696",
@@ -5809,23 +5769,6 @@
       "payoff": "He gets $13, but one NPC fights back and the streamer accidentally shoots, alerting cops.",
       "evidence": "Plus $13 wallet popup on screen",
       "score": 85.0,
-      "fingerprint": "",
-      "gta_vi_evidence": "",
-      "alternate_cuts": []
-    },
-    {
-      "id": "a9f65b79e6cc56cd07fb",
-      "span": {
-        "source": "youtube:S3NEzaumEnQ",
-        "start": 10155.84,
-        "end": 10183.84
-      },
-      "theme": "driving",
-      "hook": "Lucia approaches a custom car.",
-      "setup": "Lucia walks across a lot toward a vehicle.",
-      "payoff": "Lucia enters the custom car and the view transitions to a map overview.",
-      "evidence": "Character walks to vehicle and enters it.",
-      "score": 75.0,
       "fingerprint": "",
       "gta_vi_evidence": "",
       "alternate_cuts": []
@@ -6114,23 +6057,6 @@
       "setup": "The player runs across an open dirt airstrip toward a red crop duster plane.",
       "payoff": "The player reaches the aircraft and prepares to interact with the NPC pilot.",
       "evidence": "The player character runs toward the parked red crop duster plane.",
-      "score": 75.0,
-      "fingerprint": "",
-      "gta_vi_evidence": "",
-      "alternate_cuts": []
-    },
-    {
-      "id": "b7f8a472505a53bd9696",
-      "span": {
-        "source": "twitch-vod:2949496936",
-        "start": 8991.0,
-        "end": 9006.0
-      },
-      "theme": "discovery",
-      "hook": "Playing Apple Shot",
-      "setup": "The player interacts with NPCs to start a minigame called Apple Shot.",
-      "payoff": "The player throws a football and successfully completes the throw during the minigame.",
-      "evidence": "How you like that, Sweaty J you bitch?",
       "score": 75.0,
       "fingerprint": "",
       "gta_vi_evidence": "",
@@ -6681,17 +6607,102 @@
       "alternate_cuts": []
     },
     {
-      "id": "7222b22efed09e39a52b",
+      "id": "06c96f681b5ddc1a589d",
       "span": {
-        "source": "youtube:S3NEzaumEnQ",
-        "start": 10373.84,
-        "end": 10412.84
+        "source": "twitch-vod:2956347495",
+        "start": 14813.133,
+        "end": 14844.667
+      },
+      "theme": "party",
+      "hook": "Jason dances in the club",
+      "setup": "Jason and Lucia are inside a crowded party venue with flashing lights.",
+      "payoff": "Jason continues dancing as patrons react around him.",
+      "evidence": "Jason is seen dancing on stage in underwear while patrons cheer.",
+      "score": 75.0,
+      "fingerprint": "",
+      "gta_vi_evidence": "",
+      "alternate_cuts": []
+    },
+    {
+      "id": "96d08a8b2efe042f1d2e",
+      "span": {
+        "source": "twitch-vod:2956142352",
+        "start": 10905.0,
+        "end": 10939.0
+      },
+      "theme": "driving",
+      "hook": "Streamer navigates a damaged red car through city traffic.",
+      "setup": "The player drives down a multi-lane highway while talking to the stream.",
+      "payoff": "The car approaches an intersection, narrowly avoiding collisions as the streamer reacts.",
+      "evidence": "Vehicle approaches intersection and makes a turn with visible damage on the body.",
+      "score": 75.0,
+      "fingerprint": "",
+      "gta_vi_evidence": "",
+      "alternate_cuts": []
+    },
+    {
+      "id": "7ebdb66b2f726557895f",
+      "span": {
+        "source": "twitch-vod:2956680886",
+        "start": 9545.0,
+        "end": 9565.667
+      },
+      "theme": "driving",
+      "hook": "Close-quarters highway drifting with commentary",
+      "setup": "Jason and Lucia drive a green sports car on a bustling Vice City highway under a bridge, drifting against traffic.",
+      "payoff": "Jason remarks 'That counts as a win...' as they narrowly avoid crashing into surrounding vehicles.",
+      "evidence": "Jason: 'That counts as a win...'",
+      "score": 75.0,
+      "fingerprint": "",
+      "gta_vi_evidence": "",
+      "alternate_cuts": []
+    },
+    {
+      "id": "5e1480b12ece668826e7",
+      "span": {
+        "source": "twitch-vod:2956347495",
+        "start": 27605.48,
+        "end": 27620.48
       },
       "theme": "discovery",
-      "hook": "Lucia returns to the drug lab apartment.",
-      "setup": "Lucia navigates back through hospital staff and outside.",
-      "payoff": "Lucia returns to the apartment with chemical flasks and answers a phone call.",
-      "evidence": "Lucia re-enters the apartment with chemical equipment.",
+      "hook": "Exploring the vast map of Leonida and Vice City.",
+      "setup": "The player opens the full-screen map interface showing marker locations and surrounding regions like Vice Beach and Downtown.",
+      "payoff": "The map interface closes and transitions directly to gameplay as the character drives onto a highway.",
+      "evidence": "The map displays Vice City, Leonida, and various district markers before transitioning to the highway view.",
+      "score": 75.0,
+      "fingerprint": "",
+      "gta_vi_evidence": "",
+      "alternate_cuts": []
+    },
+    {
+      "id": "644ae0a46092fbe8f459",
+      "span": {
+        "source": "twitch-vod:2956680886",
+        "start": 7134.26,
+        "end": 7192.26
+      },
+      "theme": "mission",
+      "hook": "Trying out clothes for Jason in a boutique.",
+      "setup": "The player dresses Jason in a brown jacket and later a blazer in the changing room area.",
+      "payoff": "Jason is customized with various shirts, pants, shoes, and accessories while chat reacts.",
+      "evidence": "Character menus and clothing selections visible on screen for Jason.",
+      "score": 75.0,
+      "fingerprint": "",
+      "gta_vi_evidence": "",
+      "alternate_cuts": []
+    },
+    {
+      "id": "fe2efaf1b3429c70e2e4",
+      "span": {
+        "source": "twitch-vod:2956142352",
+        "start": 11134.0,
+        "end": 11174.0
+      },
+      "theme": "driving",
+      "hook": "Near miss with a large semi-truck.",
+      "setup": "The player drives down a boulevard alongside large commercial trucks.",
+      "payoff": "The car narrowly weaves past a large truck with the Black Holes logo.",
+      "evidence": "The red car threads between traffic near a large trailer truck.",
       "score": 72.0,
       "fingerprint": "",
       "gta_vi_evidence": "",
@@ -6732,6 +6743,23 @@
       "alternate_cuts": []
     },
     {
+      "id": "099602f64836a7006d08",
+      "span": {
+        "source": "twitch-vod:2956142352",
+        "start": 10963.0,
+        "end": 10994.0
+      },
+      "theme": "driving",
+      "hook": "Close call during city driving leads to panic.",
+      "setup": "The player continues driving the red car through heavy traffic streets.",
+      "payoff": "The car rear-ends another vehicle at a low-speed turn, prompting an exclamation.",
+      "evidence": "Car bumps into another vehicle near an intersection.",
+      "score": 70.0,
+      "fingerprint": "",
+      "gta_vi_evidence": "",
+      "alternate_cuts": []
+    },
+    {
       "id": "ebc8985adbccd78d1bd9",
       "span": {
         "source": "twitch-vod:2954344238",
@@ -6760,23 +6788,6 @@
       "setup": "The player equips binoculars next to the car.",
       "payoff": "The player uses the binocular scope to look closely at details.",
       "evidence": "Binocular view inspects objects near a concrete wall.",
-      "score": 65.0,
-      "fingerprint": "",
-      "gta_vi_evidence": "",
-      "alternate_cuts": []
-    },
-    {
-      "id": "a86ab4f6120eef948dcb",
-      "span": {
-        "source": "twitch-vod:2954391037",
-        "start": 18216.0,
-        "end": 18228.0
-      },
-      "theme": "comedy",
-      "hook": "Interacting with pedestrians and dogs on the sidewalk",
-      "setup": "The player walks down a sidewalk alongside an NPC walking a dog.",
-      "payoff": "The player observes the dog while chat and streamer react humorously.",
-      "evidence": "The player stands next to an NPC and a dog on the urban sidewalk.",
       "score": 65.0,
       "fingerprint": "",
       "gta_vi_evidence": "",
@@ -6840,26 +6851,6 @@
     },
     {
       "span": {
-        "source": "youtube:SctVkyVR2IA",
-        "start": 229.96,
-        "end": 524.96
-      },
-      "theme": "podcast",
-      "story": "A chronological breakdown of modders attempting to run GTA VI assets on PC without the missing .exe, detailing the creation of open-source emulators like ScarlettX and Leonida, analyzing code commits, and examining the challenges of unencrypted asset files versus encrypted archive indexes.",
-      "score": 94.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2947224361",
-        "start": 22459.0,
-        "end": 22722.0
-      },
-      "theme": "mission",
-      "story": "The player navigates the streets of Vice City, enters a motel room containing a gruesome crime scene, loots money and items from the bodies, and exits back into the active world.",
-      "score": 95.0
-    },
-    {
-      "span": {
         "source": "youtube:MqFGfn22BmY",
         "start": 183.0,
         "end": 490
@@ -6870,32 +6861,12 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2945301676",
-        "start": 4178.0,
-        "end": 4518.0
+        "source": "twitch-vod:2947224361",
+        "start": 22459.0,
+        "end": 22722.0
       },
       "theme": "mission",
-      "story": "A complete sequence showing characters planning, positioning, and executing surveillance on a motel room.",
-      "score": 95.0
-    },
-    {
-      "span": {
-        "source": "youtube:Ra6sNe8s2Hc",
-        "start": 345.26,
-        "end": 609.26
-      },
-      "theme": "mission",
-      "story": "The streamers attempt multiple store robberies across Vice City, upgrading their weapons, cracking safes under tight time pressure, dealing with escalating police heat levels, and escaping through city streets.",
-      "score": 92.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2941161789",
-        "start": 20492.7,
-        "end": 20842.7
-      },
-      "theme": "chase",
-      "story": "A prolonged escape attempt starting with a military armored vehicle on the road, transitioning to a high-speed boat chase through Leonida Bay, and dealing with persistent police helicopters.",
+      "story": "The player navigates the streets of Vice City, enters a motel room containing a gruesome crime scene, loots money and items from the bodies, and exits back into the active world.",
       "score": 95.0
     },
     {
@@ -6910,13 +6881,13 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2943252066",
-        "start": 14045.0,
-        "end": 14315.0
+        "source": "twitch-vod:2945301676",
+        "start": 4178.0,
+        "end": 4518.0
       },
       "theme": "mission",
-      "story": "The complete execution of the Sinfrontera National Bank heist, from the initial rooftop defense and vault drilling minigames to navigating the micro-camera through the conduits and finally cracking the vault door open.",
-      "score": 94.0
+      "story": "A complete sequence showing characters planning, positioning, and executing surveillance on a motel room.",
+      "score": 95.0
     },
     {
       "span": {
@@ -6930,33 +6901,13 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2953104888",
-        "start": 7731.12,
-        "end": 8050.0
+        "source": "twitch-vod:2941161789",
+        "start": 20492.7,
+        "end": 20842.7
       },
-      "theme": "mission",
-      "story": "A narrative sequence following Jason and Lucia in their apartment, meeting Valentina, discussing finances, and checking phone messages regarding upcoming jobs in Vice City.",
-      "score": 92.0
-    },
-    {
-      "span": {
-        "source": "youtube:QV9A1GYQ4Sc",
-        "start": 194.0,
-        "end": 462.0
-      },
-      "theme": "driving",
-      "story": "A sustained look at vehicle mechanics, damage modeling, custom resprays, environmental weather effects like rain wipers on first-person phone view, and business delivery vehicles.",
-      "score": 90.0
-    },
-    {
-      "span": {
-        "source": "twitch-vod:2951925522",
-        "start": 14084.0,
-        "end": 14381.0
-      },
-      "theme": "mission",
-      "story": "The player checks the map for a stranger side quest, rides to the location, gets ambushed while helping load a couch, wakes up trapped in a container, and listens to the captor's twisted monologue about survival and natural selection.",
-      "score": 92.0
+      "theme": "chase",
+      "story": "A prolonged escape attempt starting with a military armored vehicle on the road, transitioning to a high-speed boat chase through Leonida Bay, and dealing with persistent police helicopters.",
+      "score": 95.0
     },
     {
       "span": {
@@ -6970,6 +6921,66 @@
     },
     {
       "span": {
+        "source": "twitch-vod:2943252066",
+        "start": 14045.0,
+        "end": 14315.0
+      },
+      "theme": "mission",
+      "story": "The complete execution of the Sinfrontera National Bank heist, from the initial rooftop defense and vault drilling minigames to navigating the micro-camera through the conduits and finally cracking the vault door open.",
+      "score": 94.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2956248537",
+        "start": 12413.0,
+        "end": 12733.0
+      },
+      "theme": "mission",
+      "story": "Lucia transports a caged chimp via forklift from a facility to a dock where Jeremy is waiting with a boat, culminating in a chaotic encounter when the chimp escapes and attacks the crew.",
+      "score": 92.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2956347495",
+        "start": 25015.0,
+        "end": 25365.0
+      },
+      "theme": "mission",
+      "story": "Jason and Lucia arrive at the Jack of Hearts club in Vice City, enter to meet D, navigate the busy club interior, interact with dancers, throw cash on the dance floor, and move upstairs to meet Boobie.",
+      "score": 92.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2956680886",
+        "start": 10892.0,
+        "end": 11212.0
+      },
+      "theme": "driving",
+      "story": "The player participates in a late-night street race across Vice City ('Mural Tour'), navigating heavy traffic, experiencing multiple crashes and wipeouts, and struggling to maintain position against rival cars while characters banter.",
+      "score": 92.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2953104888",
+        "start": 7731.12,
+        "end": 8050.0
+      },
+      "theme": "mission",
+      "story": "A narrative sequence following Jason and Lucia in their apartment, meeting Valentina, discussing finances, and checking phone messages regarding upcoming jobs in Vice City.",
+      "score": 92.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2951925522",
+        "start": 14084.0,
+        "end": 14381.0
+      },
+      "theme": "mission",
+      "story": "The player checks the map for a stranger side quest, rides to the location, gets ambushed while helping load a couch, wakes up trapped in a container, and listens to the captor's twisted monologue about survival and natural selection.",
+      "score": 92.0
+    },
+    {
+      "span": {
         "source": "twitch-vod:2948343508",
         "start": 10430.0,
         "end": 10701.0
@@ -6977,16 +6988,6 @@
       "theme": "mission",
       "story": "Jason and Lucia investigate a motel to find Benedict Halifax, navigating door-to-door conversations before discovering him with other guests and interrogating him at gunpoint.",
       "score": 92.0
-    },
-    {
-      "span": {
-        "source": "youtube:dMfN68hBoc8",
-        "start": 2190.02,
-        "end": 2503.02
-      },
-      "theme": "comedy",
-      "story": "A collection of chaotic open-world interactions, including vehicle thefts, animal attacks, and hilarious physics glitches.",
-      "score": 85.0
     },
     {
       "span": {
@@ -7130,16 +7131,6 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2936722475",
-        "start": 49444.0,
-        "end": 49723.0
-      },
-      "theme": "mission",
-      "story": "The player conducts a bank heist inside Lombank, loots cash while managing hostages, shoots their way through responding police officers in the lobby, steals a police vehicle to escape downtown, and navigates an intense urban pursuit.",
-      "score": 92.0
-    },
-    {
-      "span": {
         "source": "twitch-vod:2937333836",
         "start": 10762.72,
         "end": 11101.72
@@ -7147,6 +7138,16 @@
       "theme": "chase",
       "story": "Jason and Lucia navigate a high-intensity 5-star police escape through rural terrain, utilizing cover, changing disguises, and shooting down pursuing helicopters.",
       "score": 92.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2952391742",
+        "start": 18322.0,
+        "end": 18607.0
+      },
+      "theme": "mission",
+      "story": "The player participates in a film set mission involving lotion application, fistfights, and exploring the mansion.",
+      "score": 90.0
     },
     {
       "span": {
@@ -7180,6 +7181,16 @@
     },
     {
       "span": {
+        "source": "twitch-vod:2956347495",
+        "start": 14813.0,
+        "end": 15129.0
+      },
+      "theme": "party",
+      "story": "Jason and Lucia explore a bustling nightclub, interact with guests, dance, and participate in intimate club activities.",
+      "score": 88.0
+    },
+    {
+      "span": {
         "source": "twitch-vod:2954391037",
         "start": 24295.0,
         "end": 24555.0
@@ -7210,13 +7221,23 @@
     },
     {
       "span": {
-        "source": "twitch-vod:2935805716",
-        "start": 126.0,
-        "end": 420.0
+        "source": "twitch-vod:2956347495",
+        "start": 27605.48,
+        "end": 27865.48
       },
       "theme": "mission",
-      "story": "Jason and Lucia drive through Vice City, stop at a gas station, and explore the interior store and backrooms.",
-      "score": 88.0
+      "story": "The video starts with the player reviewing the Leonida and Vice City map interface, then transitions to driving a red muscle car through city streets. The player arrives at the Jack of Hearts club, enters through security, navigates the crowded interior, and heads upstairs into a recording studio to observe a music production session.",
+      "score": 86.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2956142352",
+        "start": 10011.74,
+        "end": 10321.74
+      },
+      "theme": "driving",
+      "story": "The player opens the map to locate a robbery opportunity in Vice City, gets into a classic red car, and drives through dense city streets while listening to character dialogue between Jason and Lucia.",
+      "score": 86.0
     },
     {
       "span": {
@@ -7240,6 +7261,26 @@
     },
     {
       "span": {
+        "source": "twitch-vod:2956142352",
+        "start": 10904.0,
+        "end": 11164.0
+      },
+      "theme": "driving",
+      "story": "A continuous sequence of driving through Vice City, highlighting near misses, traffic navigation, and a major intersection pileup.",
+      "score": 82.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2956680886",
+        "start": 9545.0,
+        "end": 9810.0
+      },
+      "theme": "driving",
+      "story": "A sustained driving sequence through Vice City's highway and downtown districts, featuring near-misses, street race location scouting, and character banter between Jason and Lucia about driving competence.",
+      "score": 82.0
+    },
+    {
+      "span": {
         "source": "twitch-vod:2954391037",
         "start": 17895.0,
         "end": 18155.0
@@ -7247,6 +7288,16 @@
       "theme": "mission",
       "story": "The player drives sports cars, navigates the city streets of Leonida, interacts via phone calls about criminal deals, investigates trunks, and engages in confrontations.",
       "score": 82.0
+    },
+    {
+      "span": {
+        "source": "twitch-vod:2956680886",
+        "start": 7134.26,
+        "end": 7414.26
+      },
+      "theme": "mission",
+      "story": "Jason and Lucia spend extended time trying on different outfits, shoes, and accessories inside a clothing boutique in GTA VI.",
+      "score": 80.0
     },
     {
       "span": {
